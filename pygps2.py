@@ -1,3 +1,8 @@
+"""
+MIT License - Copyright (c) 2026 saradaabura
+See LICENSE file for full license text.
+"""
+
 # Version3.96
 import time
 import math
